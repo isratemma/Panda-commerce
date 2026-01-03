@@ -1,0 +1,230 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+.container {
+  max-width: 1250px;
+  margin: auto;
+}
+.common-section-title {
+  font-size: 36px;
+  font-weight: 700;
+}
+.panda-btn {
+  border-radius: 6px;
+  background: linear-gradient(
+    180deg,
+    rgb(255, 20, 147) 0%,
+    rgb(255, 136, 136) 100%
+  );
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  font-weight: bold;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  background-color: white;
+}
+.products-li{
+  position: relative;
+}
+.dropdown-menu{
+  position: absolute;
+  top: 100%;
+  list-style: none;
+  background-color: white;
+  padding: 5px 0;
+  border-radius: 0  0 15px 15px;
+  width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  visibility: hidden;
+  transition: 0.5s;
+}
+.products-li:hover .dropdown-menu{
+  visibility: visible;
+}
+.search-parent {
+  position: relative;
+  color: #707070;
+}
+
+.search-parent input {
+  border-radius: 66px;
+  padding: 15px 30px;
+  width: 400px;
+  background-color: rgb(240, 240, 240);
+  border: none;
+}
+.search-parent i {
+  position: absolute;
+  top: 17px;
+  right: 30px;
+}
+.nav-items {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+}
+.nav-items li {
+  margin: 0 15px;
+}
+.nav-items li a {
+  text-decoration: none;
+  color: #707070;
+  font-weight: 700;
+  font-size: 18px;
+}
+/* Banner Section */
+.banner {
+  background: rgb(254, 234, 233);
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 28px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+.banner h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #212121;
+}
+.banner p {
+  color: black;
+  max-width: 550px;
+}
+.banner img {
+  width: 407px;
+  height: 378px;
+}
+.banner-price {
+  color: #ff136f;
+  font-weight: bold;
+  font-size: 52px;
+  margin-left: 0;
+  display: block;
+}
+.categories{
+}
+.category-card-1 {
+  background: linear-gradient(
+    151.85deg,
+    rgb(255, 156, 53) 14.537%,
+    rgb(255, 103, 55) 85.462%
+  );
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  align-items: ;center;
+  padding: 30px;
+  border-radius: 10px;
+}
+.category-card{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 10px;
+}
+.category-card h3 {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  max-width: 120px;
+}
+.categories-card-container {
+  display: flex;
+  gap: 20px;
+}
+.category-card-2{
+  background: linear-gradient(180deg,
+  rgb(255,88,155)0.006%,
+  rgb(255,19,111)99.994%);
+  padding: 20px;
+  border-radius: 10px;
+
+}
+.category-card-3{
+background: linear-gradient(
+    151.85deg,
+    rgb(255, 156, 53) 14.537%,
+    rgb(255, 103, 55) 85.462%
+  );
+  padding: 20px;
+  border-radius: 10px;
+
+}
+.shoes-section {
+  background: rgb(244,244,244);
+  padding: 50px 0;
+}
+
+.shoe-card-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+.shoe-card{
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0px -4px 76px -17px rgba(0, 0, 0, 0.75);
+}
+.shoe-price {
+  display: block;
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+.shoe-card img {
+  width: 336px;
+  height:280px;
+}
+.shoe-card .panda-btn {
+  background: #212121}
+
+  .shoes-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  .shoes-section-header p {
+    color: green;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 20px;
+  }
+  .shoes-section-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+  }
+  .contact-us{
+    background-color: pink;
+    text-align: center;
+    padding:75px 15px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    
+  }
+  .contact-input{
+    display: flex;
+    justify-content: center;
+  }
+  .contact-input input{
+    border-radius: 66px;
+    padding: 15px 152px;
+    width: 400px;
+    border: none;
+
+  }
+  .contact-input .panda-btn{
+    border-radius: 50px;
+  }
